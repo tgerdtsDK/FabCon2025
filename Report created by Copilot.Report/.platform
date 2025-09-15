@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Report",
+    "displayName": "Report created by Copilot"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "c538941a-028a-bc97-49f9-dcad8368e790"
+  }
+}

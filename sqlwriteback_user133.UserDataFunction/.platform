@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "UserDataFunction",
+    "displayName": "sqlwriteback_user133"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "e80f7492-1110-9cdb-461d-96f1f461db01"
+  }
+}

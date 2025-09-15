@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SQLDatabase",
+    "displayName": "FabCon_SQLdatabase_User133"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "1e4cae88-b68f-8079-4909-bf451b73b866"
+  }
+}
